@@ -1,0 +1,5 @@
+##
+# Nudge docs site. Full list of options: config.yml.template
+#
+site_title: Nudge
+theme: default
