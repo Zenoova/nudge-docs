@@ -1,0 +1,10 @@
+---
+# cPanel Git Version Control deployment for nudge.gumbraise.com.
+# The subdomain's document root is the repository itself (~/repositories/nudge-docs),
+# so deploying only installs Pico's git-ignored dependencies in place
+# (vendor/, themes/default, plugins/PicoDeprecated) from composer.lock.
+deployment:
+  tasks:
+    - export REPOPATH=$HOME/repositories/nudge-docs
+    - export COMPOSER_BIN=$(command -v composer || echo /opt/cpanel/composer/bin/composer)
+    - cd $REPOPATH && $COMPOSER_BIN install --no-dev --no-interaction --prefer-dist --optimize-autoloader
