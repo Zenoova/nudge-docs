@@ -2,8 +2,8 @@
 export const site = {
   name: "Nudge",
   title: "Nudge, the smart alarm for Apple Watch",
-  /** The App Store listing points at this address. */
-  url: "https://nudge.gumbraise.com",
+  /** The App Store listing still uses `nudge.gumbraise.com`, which redirects here. */
+  url: "https://nudge.zenoova.com",
   company: { name: "Zenoova", url: "https://zenoova.com" },
   /** The id of this project in the list of the Zenoova projects. */
   projectId: "nudge",
