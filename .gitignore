@@ -1,15 +1,8 @@
-# Linux
-*~
-*.swp
-
-# Windows
-Thumbs.db
-desktop.ini
-
-# Mac OS X
+/node_modules
+/.next/
+/out/
 .DS_Store
-._*
-
-# Composer
-/composer.phar
-/vendor
+.env*
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*

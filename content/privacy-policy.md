@@ -80,4 +80,4 @@ If we change how Nudge handles data, we will update this page and its effective 
 Zenoova  
 [kellis@zenoova.com](mailto:kellis@zenoova.com)
 
-See also: [Terms of Use](%base_url%?user-policy) · [Support](%base_url%?support)
+See also: [Terms of Use](/user-policy/) · [Support](/support/)

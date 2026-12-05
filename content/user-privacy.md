@@ -25,4 +25,4 @@ Nudge only stores your alarm settings and the state of the current alarm or nap,
 
 ## Questions
 
-Read the full [Privacy Policy](%base_url%?privacy-policy) or contact us at [kellis@zenoova.com](mailto:kellis@zenoova.com).
+Read the full [Privacy Policy](/privacy-policy/) or contact us at [kellis@zenoova.com](mailto:kellis@zenoova.com).

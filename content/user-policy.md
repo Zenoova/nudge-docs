@@ -42,7 +42,7 @@ Nudge, its name, icon, design and content belong to Zenoova. Apple, Apple Watch,
 
 ## 7. Privacy
 
-Nudge does not collect personal data. Our [Privacy Policy](%base_url%?privacy-policy) explains how the app uses data on your devices.
+Nudge does not collect personal data. Our [Privacy Policy](/privacy-policy/) explains how the app uses data on your devices.
 
 ## 8. Warranty and liability
 
@@ -64,4 +64,4 @@ These terms are governed by the laws of France, without prejudice to the mandato
 
 Questions about these terms: [kellis@zenoova.com](mailto:kellis@zenoova.com)
 
-See also: [Privacy Policy](%base_url%?privacy-policy) · [Support](%base_url%?support)
+See also: [Privacy Policy](/privacy-policy/) · [Support](/support/)

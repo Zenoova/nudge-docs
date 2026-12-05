@@ -80,10 +80,10 @@ No. Nudge does not diagnose sleep disorders or detect sleep stages with certaint
 
 ## Privacy
 
-Nudge doesn't collect any personal data: no account, no tracking, no ads, and your health data never leaves your Apple Watch. Read the full [Privacy Policy](%base_url%?privacy-policy).
+Nudge doesn't collect any personal data: no account, no tracking, no ads, and your health data never leaves your Apple Watch. Read the full [Privacy Policy](/privacy-policy/).
 
 ## Contact
 
 Email: **[kellis@zenoova.com](mailto:kellis@zenoova.com)**
 
-See also: [Privacy Policy](%base_url%?privacy-policy) · [Terms of Use](%base_url%?user-policy)
+See also: [Privacy Policy](/privacy-policy/) · [Terms of Use](/user-policy/)
