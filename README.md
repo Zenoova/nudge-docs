@@ -1,34 +1,29 @@
-Pico
-====
+# nudge-docs
 
-[![License](https://picocms.github.io/badges/pico-license.svg)](https://github.com/picocms/pico-composer/blob/master/LICENSE)
-[![Version](https://picocms.github.io/badges/pico-version.svg)](https://github.com/picocms/pico-composer#install)
-[![Freenode IRC Webchat](https://picocms.github.io/badges/pico-chat.svg)](https://webchat.freenode.net/?channels=%23picocms)
-[![Open Bounties on Bountysource](https://www.bountysource.com/badge/team?team_id=198139&style=bounties_received)](https://www.bountysource.com/teams/picocms)
+The pages of [Nudge](https://apps.apple.com/app/id6817124230) that the App Store asks for: `nudge.gumbraise.com`.
 
-Pico is a stupidly simple, blazing fast, flat file CMS.
+A static Next.js site, light only, published on GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
 
-Visit us at http://picocms.org/ and see http://picocms.org/about/ for more info.
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run typecheck && npm run lint && npm run build
+```
 
-This is Pico's [Composer][] starter project. `picocms/pico-composer` is the frame for basically all Pico installations starting with Pico 2.0, but doesn't consist of any considerable code itself. It's main purpose is to simply depend on Pico. Please refer to the ["Install"][MainRepoInstall] and ["Upgrade"][MainRepoUpgrade] sections of our main repository for information about how to install, upgrade and use Pico.
+## Pages
 
-Screenshot
-----------
+Each Markdown file of `content/` is a page: `support.md` is `/support/`, and `index.md` is the home page. `Title` and
+`Description` in the front matter are those of the page. HTML written in the Markdown is kept. Pictures are in `public/`.
 
-![Pico Screenshot](https://picocms.github.io/screenshots/pico-21.png)
+| File | Address | In the App Store listing |
+|---|---|---|
+| `content/marketing.md` | `/marketing/` | Marketing URL |
+| `content/privacy-policy.md` | `/privacy-policy/` | Privacy policy URL |
+| `content/support.md` | `/support/` | Support URL |
+| `content/user-privacy.md` | `/user-privacy/` | Privacy choices URL |
+| `content/user-policy.md` | `/user-policy/` | |
 
-Getting Help
-------------
+Addresses of the former site, such as `/?support`, are sent on to the page by a script in `src/app/layout.tsx`. Keep it: the
+store listing and old links use them.
 
-Please refer to the ["Getting Help" section][MainRepoGettingHelp] of our main repository.
-
-Contributing
-------------
-
-Please refer to the ["Contributing" section][MainRepoContributing] of our main repository.
-
-[Composer]: https://getcomposer.org/
-[MainRepoInstall]: https://github.com/picocms/Pico#install
-[MainRepoUpgrade]: https://github.com/picocms/Pico#upgrade
-[MainRepoGettingHelp]: https://github.com/picocms/Pico#getting-help
-[MainRepoContributing]: https://github.com/picocms/Pico#contributing
+The project menu of the navbar reads `database/projects.json` of [Zenoova/zenoova](https://github.com/Zenoova/zenoova).
