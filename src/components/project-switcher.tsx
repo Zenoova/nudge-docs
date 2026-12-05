@@ -71,13 +71,16 @@ export function ProjectSwitcher() {
     <Dialog.Root open={open} onOpenChange={change} modal={false}>
       {/* As tall as the navbar, so that the mouse goes from here to the panel without crossing a gap. */}
       <div className="flex h-(--nav) min-w-0 items-center" onPointerEnter={enter} onPointerLeave={leave}>
-        <Link href="/" onClick={() => change(false)} className="truncate rounded-lg px-2 py-1.5 text-sm font-semibold text-foreground">
-          {site.name}
+        <Link href="/" onClick={() => change(false)} className="flex min-w-0 items-center gap-1.5 rounded-lg px-1.5 py-1.5 text-sm font-semibold text-foreground max-[22.5rem]:px-1 sm:gap-2 sm:px-2">
+          {/* A small picture of `public/`, shown as it is. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/nudge/logo.png" alt="" width={20} height={20} className="size-5 shrink-0" />
+          <span className="truncate">{site.name}</span>
         </Link>
         <Dialog.Trigger
           onPointerDown={(event) => (lastPointer.current = event.pointerType)}
           onClick={clickArrow}
-          className="group grid size-8 shrink-0 place-items-center rounded-lg text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/60"
+          className="group grid size-7 shrink-0 max-[22.5rem]:size-5 sm:size-8 place-items-center rounded-lg text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/60"
         >
           <ChevronDown className="size-3.5 transition-transform group-data-[state=open]:rotate-180" aria-hidden="true" />
           <span className="sr-only">Open the project menu</span>
